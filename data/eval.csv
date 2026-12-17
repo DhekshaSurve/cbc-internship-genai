@@ -1,0 +1,13 @@
+question,doc
+"How much is the B.Tech fee per year?",fees.md
+"What is the late fee?",fees.md
+"When must I be back in the hostel on a weekday?",hostel.md
+"How many books can I borrow?",library.md
+"Is the library open on Sunday?",library.md
+"How much attendance do I need for exams?",exams.md
+"How do I apply for revaluation?",exams.md
+"What CGPA do I need for placements?",placements.md
+"How much is the bus pass?",transport.md
+"How do I start a new club?",clubs.md
+"I forgot my Wi-Fi password",it-help.md
+"When is the tech fest?",clubs.md
