@@ -1,10 +1,10 @@
 # Day 1: How a language model works
 
-What I built: ...
+What I built: A simple Python language model that reads handbook documents and predicts the next word.
 
-What it printed: ...
+What it printed: 8 documents, 488 tokens, 211 unique tokens, common words and a generated sentence starting with "library".
 
-What I learned: ...
+What I learned: I learned how text is broken into tokens, how words are counted and how a model predicts the next word. I also understood that real LLMs use much more context to generate meaningful responses.
 
 ![output](output_day1.png)
 
