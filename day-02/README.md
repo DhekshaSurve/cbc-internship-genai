@@ -1,10 +1,18 @@
 # Day 2: Prompt basics
 
-What I built: ...
+What I built: The program evaluated all four prompts and displayed their scores. My new library_rules prompt successfully scored 5/5.
 
-What it printed: ...
+It also printed the filled prompt template using the .format() method.
 
-What I learned: ...
+What it printed: The program evaluated all four prompts and displayed their scores. My new library_rules prompt successfully scored 5/5.
+
+It also printed the filled prompt template using the .format() method.
+
+What I learned: - How prompt scoring works using regular expressions.
+- How to add new entries to a Python dictionary.
+- How a for loop checks multiple prompts.
+- How functions, conditions and dictionary methods work together.
+- How .format() fills placeholders in a string.
 
 ![output](output_day2.png)
 
