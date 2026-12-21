@@ -1,10 +1,21 @@
 # Day 3: Call an LLM API safely
 
-What I built: ...
+What I built: Created day-03/call_llm.py, a Python program that demonstrates how to connect to an LLM API. It includes an offline stub, API authentication, timeout handling, retries and error handling.
 
-What it printed: ...
+What it printed: Mode: stub
+Answer: [offline stub] I would answer: 'What is the late fee?'...
+Key read from the environment: no key set (that is fine for today)
 
-What I learned: ...
+What I learned:
+How Python communicates with an LLM using an API.
+
+How to read API credentials using environment variables.
+
+How functions, conditions, loops and exception handling work together.
+
+How retry mechanisms and timeouts handle API failures.
+
+Why API keys should never be hardcoded or exposed in files
 
 ![output](output_day3.png)
 
