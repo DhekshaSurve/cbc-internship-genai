@@ -1,10 +1,21 @@
 # Day 4: Embeddings and similarity
 
-What I built: ...
+What I built:
 
-What it printed: ...
+I built a text similarity program using TF-IDF and cosine similarity. It converts sentences into numerical vectors and compares them to find similar sentences. I also added a sentence with the same meaning as the first sentence but different words.
 
-What I learned: ...
+What it printed:
+
+- Each sentence was converted into a vector of 22 numbers.
+- Sentence 1 vs 2: 0.41
+- Sentence 1 vs 3: 0.19
+- Sentence 1 vs 4: 0.13
+
+It also identified the closest matching sentence to the given question about hostel return timings.
+
+What I learned:
+
+I learned how TF-IDF converts text into numerical vectors and how cosine similarity measures the similarity between sentences. I also understood that TF-IDF mainly matches words, whereas neural embeddings can capture meaning even when different words are used.
 
 ![output](output_day4.png)
 
