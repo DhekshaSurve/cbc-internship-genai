@@ -1,11 +1,13 @@
 # Day 5: Semantic search
 
-What I built: ...
+What I built:
+Built a semantic search system using Python and TF-IDF to search through college handbook documents and retrieve the top 3 relevant lines.
 
-What it printed: ...
+What it printed:  
+Displayed the total number of indexed lines, search queries, similarity scores, matching filenames, and relevant text.
 
-What I learned: ...
-
+What I learned:  
+Learned about TF-IDF, vectorization, cosine similarity, text retrieval, and how semantic search forms the retrieval component of a RAG system.
 ![output](output_day5.png)
 
 > How: open Day 5 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day5.png (that exact name) so the picture line shows it.
