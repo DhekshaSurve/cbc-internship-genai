@@ -1,10 +1,10 @@
 # Day 7: RAG: retrieve, then generate
 
-What I built: ...
+What I built: A basic RAG system that retrieves relevant text chunks and prepares a prompt for an LLM.
 
-What it printed: ...
+What it printed: The top 2 matching chunk IDs, their similarity scores, and the final prompt containing the retrieved context and question.
 
-What I learned: ...
+What I learned: How RAG works by combining retrieval and generation, using TF-IDF and cosine similarity to find relevant information and provide context to an LLM.
 
 ![output](output_day7.png)
 
