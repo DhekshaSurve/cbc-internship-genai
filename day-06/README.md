@@ -1,10 +1,26 @@
 # Day 6: Chunking documents
 
-What I built: ...
+What I built:
 
-What it printed: ...
+- Created `day-06/chunk.py` to split handbook documents into smaller chunks.
+- Used 220-character chunks with 40-character overlap.
+- Saved chunks in `data/chunks.json`.
 
-What I learned: ...
+What it printed:
+
+- Total number of chunks.
+- Longest chunk length.
+- Chunks per document.
+- Example chunk and its ID.
+- Confirmation: `Saved data/chunks.json`.
+
+What I learned:
+
+- Chunking, chunk size and overlap.
+- Cleaning text using `re.sub()` and `strip()`.
+- Using `rfind()` to avoid breaking words.
+- Saving chunk data in JSON.
+- How chunking supports RAG-based applications.
 
 ![output](output_day6.png)
 
